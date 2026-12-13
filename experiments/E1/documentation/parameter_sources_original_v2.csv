@@ -1,0 +1,24 @@
+parameter,unit,setting_or_range,origin,source_url,scientific_interpretation
+batch_count,batches,350,Supervisor E1 specification,,Study sample size not statistical representativeness
+random_seed,integer,20261014,Reproducibility choice,,Explicit fixed seed
+production_year,calendar,2029 / 2030 / 2038,Experimental scenarios,https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023R1184,Regulatory monthly-hourly and 2038 transition scenarios (counterfactual)
+production_duration,hours,4 to 16,Research scenario assumption,,Not an industry measured batch-size distribution
+plant_hourly_load,MW,1.4 to 5.3,Research scenario assumption,,Not a measured electrolyser fleet distribution
+system_specific_electricity,kWh per kg,54 to 58,Representative centered around DOE 55-57.5,https://www.hydrogen.energy.gov/docs/hydrogenprogramlibraries/pdfs/24005-clean-hydrogen-production-cost-pem-electrolyzer.pdf,Illustrative PEM system electricity demand; not universal
+renewable_asset_capacity,MW,Calculated to exceed hourly test demand in baseline,Modelled synthetic asset allocation,,Not a measured installation sample
+renewable_capacity_factor,unit interval,0.27 to 0.90 approximate,Seeded synthetic illustrative profile,,Must replace with ENTSO-E normalized actual profiles for final E1
+fossil_comparator,gCO2eq per MJ,94,Regulation EU 2023/1185,https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023R1185,Normative comparator
+minimum_ghg_saving,percent,70,European Commission RFNBO renewable hydrogen definition,https://energy.ec.europa.eu/topics/eus-energy-system/hydrogen/renewable-hydrogen_en,Check threshold within selected method
+GHG_components,gCO2eq per MJ,Synthetic input distributions with deliberate fault and boundary cases,Experimental accounting components; see Annex A,https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023R1185,Annex headings implemented; values not independently validated process LCA
+month_to_hour_transition,date,2030-01-01,Art. 6 EU 2023/1184,https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023R1184,Applicable by default with earlier opt-in possible
+renewable_age_maximum,months,36,Art. 5(a) EU 2023/1184,https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023R1184,Subject to Article 11 transitional phase and other derogations
+additionality_transition_end,date,2038-01-01,Art. 11 EU 2023/1184,https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023R1184,Pre-2028 fuel installation exemption through 2037
+fixed_low_price_exemption,EUR per MWh,20,Art. 6 EU 2023/1184,https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023R1184,Alternative to ETS allowance 0.36-price criterion
+ETS_allowance_price,EUR per tCO2,75,Scenario assumption,,Not measured ETS market data; source required for empirical tests
+synthetic_day_ahead_price,EUR per MWh,35 to 74 normally plus deliberately injected exceptions,Scenario assumption,,Not actual ENTSO-E market prices
+production_yield_ceiling,kg per MWh,22,Inherited prototype operational rule,,NOT RFNBO legal requirement; review specific application
+H2_LHV,MJ per kg,120,Conventional approximate lower heating value,,Declared unit assumption; not needed to invent GHG intensity
+contracted_ppa_electricity,MWh,1.25 times batch demand in controlled scenarios,Research scenario assumption,,Contract claim separate from actual generated hourly electricity
+simulated_evidence_size,bytes,1024 / 4096 / 16384,Supervisor E6 proposed comparison,,Not industrial evidence-file size distribution
+carbon_intensity_storage,milli-gCO2eq per MJ,int round(E*1000),Explicit fixed-point encoding,,Replaces old dimensionless 100 minus saving mapping for future contract revision
+signature_verification,cryptography,Ed25519 over canonical test payload,Research implementation choice,,Seed-derived keys PUBLIC TEST ONLY; not production trust

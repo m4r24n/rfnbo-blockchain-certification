@@ -1,0 +1,14 @@
+category,operation,metric,n,mean_ms,sd_ms,median_ms,p95_ms,min_ms,max_ms,median_ci95_lower_ms,median_ci95_upper_ms
+direct_blockchain,issuance,send_to_receipt_ms,30,14650.570,8022.206,11208.773,31032.238,4709.886,34907.947,10829.133,12661.171
+direct_blockchain,issuance,build_sign_ms,30,543.298,519.412,202.797,1410.393,112.628,1452.049,176.434,624.019
+direct_blockchain,issuance,submission_ms,30,142.895,170.098,46.713,355.945,26.708,776.039,36.812,157.167
+direct_blockchain,issuance,receipt_wait_ms,30,14507.675,8048.825,11142.520,30983.597,4683.178,34875.807,10725.203,12565.529
+direct_blockchain,issuance,total_ms,30,15193.868,7845.435,11574.058,31250.757,4822.514,35085.993,11330.905,12750.640
+direct_blockchain,revocation,send_to_receipt_ms,30,11443.942,4636.473,10913.910,22099.699,1612.396,25162.843,9971.989,11813.587
+direct_blockchain,revocation,build_sign_ms,30,272.900,400.781,68.062,1270.124,37.784,1447.063,56.118,219.465
+direct_blockchain,revocation,submission_ms,30,143.311,143.096,44.445,379.071,25.926,392.829,32.648,202.820
+direct_blockchain,revocation,receipt_wait_ms,30,11300.631,4674.580,10875.610,21951.920,1581.867,25131.593,9602.779,11775.630
+direct_blockchain,revocation,total_ms,30,11716.842,4656.753,11015.488,22775.469,1680.570,25230.794,10609.860,12113.588
+direct_rpc,getCertificate,elapsed_ms,30,394.406,407.708,129.686,1069.227,83.076,1216.750,116.323,434.992
+direct_rpc,getCertificate_rpc_error,elapsed_ms,1,145.153,,145.153,145.153,145.153,145.153,145.153,145.153
+direct_rpc,isValid_issued,elapsed_ms,30,395.367,404.355,125.918,1064.670,104.070,1335.765,112.923,401.846

@@ -1,0 +1,11 @@
+Category,Threat,Existing control,Residual risk and proposed production control
+Spoofing,Stolen bearer token,Backend role checks; not a token theft prevention mechanism,"Secure token issuance, expiry, rotation and transport; compromise permits impersonation"
+Spoofing,Stolen certifier key,On-chain role checks,Compromised authorized key can sign; hardware/client-side signing and role removal
+Tampering,Modified evidence,CID anchors content identity,Verify retrieved content against CID; does not establish truth or availability
+Tampering,Modified SQLite index,On-chain state remains independent of index,Reconcile index with chain; index can mislead readers
+Tampering,False compliance inputs,Off-chain E1 rule gate and on-chain carbon bound,Independent source validation; authorized direct calls can bypass E1
+Repudiation,Shared backend signer,Events record transaction signer; two local signers tested,Separate organizational keys and identity binding; shared key cannot attribute individual operators
+Information disclosure,Public evidence CIDs,No confidentiality guarantee from IPFS,Encrypt sensitive evidence and manage access keys; public metadata remains visible
+Denial of service,RPC or pinning outage,No complete mitigation demonstrated,Redundant providers and pinning; availability not guaranteed
+Elevation of privilege,Admin abuse,Single AccessControl authority; admin-gated role management,Multisig and governance policy; admin can grant roles and revoke certificates
+Denial of service,ID squatting by authorized certifier,Duplicate IDs rejected,First writer can reserve ID; organizational namespace or coordinated allocation

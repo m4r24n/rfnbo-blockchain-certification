@@ -1,0 +1,34 @@
+{
+  "batches": 350,
+  "hourly_records": 1346,
+  "simulated_passes": 105,
+  "simulated_rejections": 245,
+  "intended_scenario_disagreements": 0,
+  "confusion_against_scenario_expectations": {
+    "tp": 105,
+    "tn": 245,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+  },
+  "per_rule_failures": {
+    "additionality": 107,
+    "temporal": 51,
+    "geographic": 17,
+    "ghg": 34,
+    "audit": 17,
+    "signature": 17,
+    "yield": 17
+  },
+  "scope": "Selected PPA/same-zone/two-zone-price pathway; modeled asset output scaled from measured regional ENTSO-E profiles; simulated emissions, ETS and signatures.",
+  "NOT": "accredited independent regulatory ground truth, real PPA meter data, full life-cycle calculation",
+  "seed": 20261014,
+  "input_sha256": {
+    "entsoe_hourly_profiles_DE_LU_2025_unfilled.csv": "90893e011353057b5851f30873c9423372afe6e183775b378e4ceb28487fcd5e",
+    "entsoe_15min_profiles_DE_LU_2025_full_year.csv": "0c6a3f0637dc206b1ddf2094849f7eea8cb38152fa7b725c6c4d9d7542bae566",
+    "entsoe_hourly_profiles_FR_2025_full_year_unfilled.csv": "30e70a4f6f0e10f16110c10eb5a7815634febfe602753c74ccb40e84534ba9da",
+    "entsoe_15min_profiles_FR_2025_full_year_unfilled.csv": "e832736d0581a1b42225849f8ea2a70d399bcac89f95becc41f3673d36c1ee13"
+  }
+}

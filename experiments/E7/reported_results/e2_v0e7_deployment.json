@@ -1,0 +1,15 @@
+{
+  "chainId": 11155111,
+  "contractName": "CertificateManagerE7",
+  "contractAddress": "0x90D2F55ce7090211bF589403cFdaD66CC2735F36",
+  "administrator": "0x7623884bE7F1677b57C0441b74842c819E1bA623",
+  "sourceSha256": "9cad74a9db786de18cfa8bbd092b4cb089427c72896eb17d80baaad857d358f3",
+  "artifactSha256": "9f3e7072251a26efdb70211cdefac9592c0bfd8dfcaf37c82e9b897cc1784d2a",
+  "deploymentTx": "0x9f3813c8ccaf7e83f8324cccc35f0f489df67845b53e1f0ff89df4db801d1c68",
+  "deploymentSubmittedAtUTC": "2026-11-19T18:18:17.837Z",
+  "deploymentBlock": 12170096,
+  "deploymentGasUsed": "15247093",
+  "certifierGrantTx": "0xac2b66ba4b1557501d6760e71e942d40346eae1574401e06e5754b7df731db3b",
+  "certifierGrantBlock": 12170097,
+  "certifierGrantGasUsed": "131252"
+}

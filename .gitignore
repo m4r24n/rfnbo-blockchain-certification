@@ -1,0 +1,24 @@
+# Credentials, dependencies and generated output
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+node_modules/
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+.next/
+artifacts/
+cache/
+coverage/
+*.sqlite
+*.sqlite3
+*.db
+*.log
+*_raw.json
+# Large / third-party source data are reviewed and deposited separately.
+experiments/E1/data_empirical_input/

@@ -1,0 +1,22 @@
+granularity,certificates_per_year,environment,scenario,eur_per_issuance,annual_eur
+Daily,365,Ethereum mainnet local gas proxy,low,0.17193642517396804,62.75679518849834
+Daily,365,Ethereum mainnet local gas proxy,median,0.27186041356510404,99.22905095126298
+Daily,365,Ethereum mainnet local gas proxy,high,2.6362317926526404,962.2246043182138
+Daily,365,Higher gas sensitivity (Sepolia gas units only),low,0.736521206790096,268.83024047838506
+Daily,365,Higher gas sensitivity (Sepolia gas units only),median,1.1645639350406882,425.0658362898512
+Daily,365,Higher gas sensitivity (Sepolia gas units only),high,11.292782313802082,4121.86554453776
+Daily,365,Base mainnet execution only,snapshot,0.0031659428528000005,1.1555691412720002
+Hourly,8760,Ethereum mainnet local gas proxy,low,0.17193642517396804,1506.16308452396
+Hourly,8760,Ethereum mainnet local gas proxy,median,0.27186041356510404,2381.4972228303113
+Hourly,8760,Ethereum mainnet local gas proxy,high,2.6362317926526404,23093.39050363713
+Hourly,8760,Higher gas sensitivity (Sepolia gas units only),low,0.736521206790096,6451.925771481241
+Hourly,8760,Higher gas sensitivity (Sepolia gas units only),median,1.1645639350406882,10201.580070956428
+Hourly,8760,Higher gas sensitivity (Sepolia gas units only),high,11.292782313802082,98924.77306890624
+Hourly,8760,Base mainnet execution only,snapshot,0.0031659428528000005,27.733659390528004
+15-minute,35040,Ethereum mainnet local gas proxy,low,0.17193642517396804,6024.65233809584
+15-minute,35040,Ethereum mainnet local gas proxy,median,0.27186041356510404,9525.988891321245
+15-minute,35040,Ethereum mainnet local gas proxy,high,2.6362317926526404,92373.56201454852
+15-minute,35040,Higher gas sensitivity (Sepolia gas units only),low,0.736521206790096,25807.703085924964
+15-minute,35040,Higher gas sensitivity (Sepolia gas units only),median,1.1645639350406882,40806.32028382571
+15-minute,35040,Higher gas sensitivity (Sepolia gas units only),high,11.292782313802082,395699.092275625
+15-minute,35040,Base mainnet execution only,snapshot,0.0031659428528000005,110.93463756211202

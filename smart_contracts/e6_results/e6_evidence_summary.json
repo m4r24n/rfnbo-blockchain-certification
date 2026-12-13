@@ -1,0 +1,12 @@
+{
+  "certificate_records": 15,
+  "unique_candidate_cids": 9,
+  "unique_retrieved_cids": 9,
+  "excluded_invalid_records": 0,
+  "unavailable_unique_cids": 0,
+  "minimum_bytes": 186,
+  "median_bytes": 375,
+  "maximum_bytes": 4096,
+  "measurement_method": "Original content byte length from local IPFS",
+  "duplicate_cids_counted_once": true
+}

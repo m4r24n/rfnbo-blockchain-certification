@@ -1,0 +1,13 @@
+scenario,batch_id,intended_eligible,calculated_eligible,failed_rules,ghg_savings_percent
+ghg_70_boundary_pass,RFNBO-E1-0013,True,True,,70.0
+ghg_70_boundary_fail,RFNBO-E1-0014,False,False,ghg,69.99
+age_36_boundary_pass,RFNBO-E1-0018,True,True,,86.170213
+transition_2038_failure,RFNBO-E1-0019,False,False,additionality,86.170213
+transition_2029_exempt,RFNBO-E1-0020,True,True,,86.170213
+temporal_month_shift,RFNBO-E1-0007,False,False,temporal,86.170213
+temporal_hour_shift,RFNBO-E1-0008,False,False,temporal,86.170213
+low_price_hour_exception,RFNBO-E1-0009,True,True,,86.170213
+cross_zone_pass,RFNBO-E1-0010,True,True,,86.170213
+cross_zone_fail,RFNBO-E1-0011,False,False,geographic,86.170213
+yield_fail,RFNBO-E1-0017,False,False,yield,86.170213
+low_wind_shortfall,RFNBO-E1-0002,False,False,additionality,86.170213

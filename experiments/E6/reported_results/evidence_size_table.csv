@@ -1,0 +1,8 @@
+metric,value
+database_records_reported,16
+nonempty_reference_records,15
+unique_retrieved_cids,9
+duplicate_references,6
+minimum_bytes,186
+median_bytes,375
+maximum_bytes,4096

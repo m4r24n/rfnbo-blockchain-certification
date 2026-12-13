@@ -1,0 +1,4 @@
+size_kib,contract_storage_gas,calldata_only_gas,event_gas,hybrid_E5_reference_gas,hybrid_saving_percent
+1,771137,62820,62820,239302,68.9676
+4,2950913,185700,185700,239302,91.8906
+16,11670017,677220,677220,239302,97.9494

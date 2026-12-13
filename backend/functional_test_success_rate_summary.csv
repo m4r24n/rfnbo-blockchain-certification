@@ -1,0 +1,3 @@
+test_case,number_of_test_runs,successful_runs,failed_runs,success_rate_percent
+Generate IPFS CID,10,0,10,0.0
+Upload production document to IPFS,10,0,10,0.0

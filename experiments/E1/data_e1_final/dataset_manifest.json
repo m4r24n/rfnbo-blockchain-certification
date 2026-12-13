@@ -1,0 +1,52 @@
+{
+  "experiment": "E1 empirical replay v3",
+  "fixed_seed": 20261014,
+  "counterfactual_production_years": [
+    2029,
+    2030,
+    2038
+  ],
+  "historical_generation_price_year": 2025,
+  "source_data_quality": "Only source hours marked observed, all 4 price quarters present; no interpolation",
+  "zone_count": 2,
+  "scenarios": [
+    "valid",
+    "low_wind_shortfall",
+    "additionality_age",
+    "aid",
+    "missing_ppa",
+    "contract_shortfall",
+    "temporal_month_shift",
+    "temporal_hour_shift",
+    "low_price_hour_exception",
+    "cross_zone_pass",
+    "cross_zone_fail",
+    "ghg_fail",
+    "ghg_70_boundary_pass",
+    "ghg_70_boundary_fail",
+    "audit_open",
+    "signature_tampered",
+    "yield_fail",
+    "age_36_boundary_pass",
+    "transition_2038_failure",
+    "transition_2029_exempt"
+  ],
+  "input_sha256": {
+    "entsoe_hourly_profiles_DE_LU_2025_unfilled.csv": "90893e011353057b5851f30873c9423372afe6e183775b378e4ceb28487fcd5e",
+    "entsoe_15min_profiles_DE_LU_2025_full_year.csv": "0c6a3f0637dc206b1ddf2094849f7eea8cb38152fa7b725c6c4d9d7542bae566",
+    "entsoe_hourly_profiles_FR_2025_full_year_unfilled.csv": "30e70a4f6f0e10f16110c10eb5a7815634febfe602753c74ccb40e84534ba9da",
+    "entsoe_15min_profiles_FR_2025_full_year_unfilled.csv": "e832736d0581a1b42225849f8ea2a70d399bcac89f95becc41f3673d36c1ee13"
+  },
+  "output_sha256": {
+    "scenario_injection_log.csv": "194697ce2164a935c573093483c2ec45bc3956467dfad459f9280796f0f8fcd3",
+    "candidate_reference_disagreements.csv": "acd9ec22a372cca6eeb8cdeb4bb223e5fa39ab7b6b88c72ee44345fc2da4c52a",
+    "candidate_vs_reference.csv": "e7c5529320e55e3d492e048f06292cad5b0bb444169dc3516a6b2d043466abf8",
+    "scenario_expectation_discrepancies.csv": "c3bf6dc749edcfc70dee614551fbca869f78b26d5584d3167aa036e278b6ffca",
+    "batches_e1.csv": "2d895c54a1fe911a3ab1d035de11b907f6b09fad732bc765dd918cc664d39ccb",
+    "boundary_case_examples.csv": "23ab2c49b8187a71d102980b8b6f74bdf0764a76f5b479003d04d2c83b6c2ca1",
+    "evaluation_results_e1.csv": "f8dc0bf8553f6bb57aaef8d1adf89aaaf4e5ec6b1b8fea97e7169974ad840fbb",
+    "reference_oracle_results.csv": "9148b8deaaef2e47df1f5e00edcd269112146cba9b7049184fec214438b0bfd7",
+    "mutation_tests.csv": "98e41d4c181bdf81a2cbc8fead546636af36c06ee4314a55cedbd26f6d64d2b9",
+    "hourly_operations_e1.csv": "94fc98ce21d82619b8578a9c7ec7afe45441b20ad05756aba7715f60b3636389"
+  }
+}

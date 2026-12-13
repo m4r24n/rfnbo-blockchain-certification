@@ -1,0 +1,4 @@
+day,date_utc,operation,batch_id,certificate_id,timestamp_utc,tx_hash,nonce,block_number,receipt_status,gas_used,effective_gas_price_wei,build_sign_ms,submission_ms,receipt_wait_ms,send_to_receipt_ms,total_ms,category,elapsed_ms,result,trial,reference_id,http_status,success,response_bytes,payload_bytes,payload_sha256,cid,note
+1.0,2026-11-20,issuance,RFNBO-E1-0001,E2-RFNBO-E1-0001,2026-11-20T04:11:37+00:00,5445725b3870f00332a8c5e089e26a0baa28ce3da1ad2078d096720646cac1a4,29.0,12172958.0,0.0,600000.0,18.0,268.625,252.63,13037.736,13290.366,13558.991,direct_write,,,,,,,,,,,
+3.0,2026-12-03,getCertificate_rpc_error,RFNBO-E1-0080,E2-RFNBO-E1-0080,2026-12-03T10:41:25+00:00,,,,,,,,,,,,direct_rpc,145.152958,block not found,,,,,,,,,
+,,api_rule_rejection,,,2026-12-03T11:38:20+00:00,,,,,,,,,,,,http,5.430833,,1.0,RFNBO-E1-0002,401.0,0.0,51.0,,,,rule-gate request failed

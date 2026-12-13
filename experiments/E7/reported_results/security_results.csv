@@ -1,0 +1,9 @@
+Metric,Passed_or_covered,Total,Scope
+Automated tests,28,28,E7 suite
+Statements,25,25,E7 contract
+Branches,36,36,E7 contract
+Functions,7,7,E7 contract
+Lines,29,29,E7 contract
+ID fuzz,30,30,15 accepted; 15 rejected; seed 20261207
+CID fuzz,30,30,21 accepted; 9 rejected; seed 20261208
+Reason fuzz,30,30,22 accepted; 8 rejected; seed 20261209

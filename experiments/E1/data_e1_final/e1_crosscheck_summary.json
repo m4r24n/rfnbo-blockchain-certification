@@ -1,0 +1,9 @@
+{
+  "n": 350,
+  "candidate_reference_disagreements": 0,
+  "eligible_batches_mutated": 105,
+  "mutation_attempts": 735,
+  "mutation_applicable": 612,
+  "mutation_reference_agreement": 612,
+  "reference_oracle_not_accredited": "Independent second software evaluator on controlled synthetic scenarios; no real PPA or regulator labels."
+}

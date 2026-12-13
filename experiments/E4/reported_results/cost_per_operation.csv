@@ -1,0 +1,15 @@
+environment,operation,scenario,gas_units,gwei,eur_per_eth,estimated_eur
+Ethereum mainnet local gas proxy,issuance,low,239302,0.5427,1323.92,0.17193642517396804
+Ethereum mainnet local gas proxy,issuance,median,239302,0.8581000000000001,1323.92,0.27186041356510404
+Ethereum mainnet local gas proxy,issuance,high,239302,8.321,1323.92,2.6362317926526404
+Ethereum mainnet local gas proxy,revocation,low,81781,0.5427,1323.92,0.058758943874904004
+Ethereum mainnet local gas proxy,revocation,median,81781,0.8581000000000001,1323.92,0.09290777545431202
+Ethereum mainnet local gas proxy,revocation,high,81781,8.321,1323.92,0.9009271641479201
+Higher gas sensitivity (Sepolia gas units only),issuance,low,1025094,0.5427,1323.92,0.736521206790096
+Higher gas sensitivity (Sepolia gas units only),issuance,median,1025094,0.8581000000000001,1323.92,1.1645639350406882
+Higher gas sensitivity (Sepolia gas units only),issuance,high,1025094,8.321,1323.92,11.292782313802082
+Higher gas sensitivity (Sepolia gas units only),revocation,low,467961,0.5427,1323.92,0.336225946548024
+Higher gas sensitivity (Sepolia gas units only),revocation,median,467961,0.8581000000000001,1323.92,0.5316297857616722
+Higher gas sensitivity (Sepolia gas units only),revocation,high,467961,8.321,1323.92,5.15521669656552
+Base mainnet execution only,issuance,snapshot,239134,0.01,1323.92,0.0031659428528000005
+Base mainnet execution only,revocation,snapshot,77291,0.01,1323.92,0.0010232710072

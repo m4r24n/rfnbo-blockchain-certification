@@ -1,0 +1,20 @@
+{
+  "timestamp_utc": "2026-12-07T18:36:46.292Z",
+  "network": "hardhat",
+  "chain_id": 31337,
+  "benchmark_contract": "0x5fbdb2315678afecb367f032d93f642f64180aa3",
+  "deployment_gas": 361704,
+  "local_block_gas_limit": 60000000,
+  "payload_sizes_bytes": [
+    1024,
+    4096,
+    16384
+  ],
+  "payload_definition": "Repeated non-zero byte 0xab",
+  "storage_condition": "Previously unused storage slots",
+  "measurement_interface": "Native Hardhat JSON-RPC",
+  "measurements": 9,
+  "marginal_storage_gas_per_byte": 709.5625,
+  "estimated_100_kib_storage_gas": 72703745,
+  "estimate_method": "Linear extrapolation from 4 and 16 KiB"
+}

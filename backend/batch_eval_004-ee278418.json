@@ -1,0 +1,12 @@
+{
+  "batch_id": "BATCH-EVAL-004-ee278418",
+  "producer": "Synthetic Hydrogen Producer",
+  "renewable_energy_source": "wind",
+  "electrolyzer_capacity_mw": 25,
+  "energy_input_mwh": 40,
+  "hydrogen_output_kg": 750,
+  "carbon_intensity": 1200,
+  "production_location": "Duisburg, Germany",
+  "production_date": "2026-03-14",
+  "audit_status": "verified"
+}

@@ -1,0 +1,7 @@
+operation,trial,start_utc,api_client_round_trip_ms,http_status,expected_rejection_eligible,error_type
+e1_rule_evaluation_read,1,2026-11-19T14:27:55.585520+00:00,130.187,200,False,
+e1_rule_evaluation_read,2,2026-11-19T14:27:55.715761+00:00,11.06,200,False,
+e1_rule_evaluation_read,3,2026-11-19T14:27:55.726836+00:00,4.691,200,False,
+batch_retrieval_read,1,2026-11-19T14:27:55.731536+00:00,3.732,200,,
+batch_retrieval_read,2,2026-11-19T14:27:55.735277+00:00,3.175,200,,
+batch_retrieval_read,3,2026-11-19T14:27:55.738461+00:00,4.396,200,,

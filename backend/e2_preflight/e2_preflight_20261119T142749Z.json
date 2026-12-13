@@ -1,0 +1,82 @@
+{
+  "study": "E2 read-only readiness and instrumentation pilot",
+  "created_at_utc": "2026-11-19T14:27:49.420573+00:00",
+  "ready_for_final_e2_write_measurements": false,
+  "reason": "Supervisor requires E7 security fixes and E5 variant freeze before E2 writes.",
+  "clock_definitions": {
+    "write": "server monotonic clock, immediately before eth_sendRawTransaction until status=1 receipt returned",
+    "api": "server request entry through full completed response, separately",
+    "read_smoke": "external local HTTP GET round-trip; not server-side component latency"
+  },
+  "required_after_freeze": {
+    "successful_issuances": 30,
+    "successful_revocations": 30,
+    "windows_on_distinct_days": 3,
+    "per_read_path": 30,
+    "stages": [
+      "validation",
+      "IPFS add",
+      "transaction build and sign",
+      "send",
+      "receipt wait",
+      "SQLite write"
+    ]
+  },
+  "environment": {
+    "os": "macOS-27.0-arm64-arm-64bit-Mach-O",
+    "cpu_architecture": "arm64",
+    "processor": "arm",
+    "cpu_logical_count": 8,
+    "python_version": "3.14.0",
+    "versions": {
+      "web3": "7.14.0",
+      "fastapi": "0.121.2",
+      "uvicorn": "0.38.0",
+      "requests": "2.32.5",
+      "python-dotenv": "1.2.1",
+      "pandas": "3.1.1",
+      "cryptography": "50.0.2"
+    },
+    "ram_bytes": 17179869184,
+    "node_version": "v22.21.1"
+  },
+  "source_hashes_sha256": {
+    "main.py": "6e3ad9b539b57bab47267eabf8691f5bb0ceb202d169f075706944e10b60da1d",
+    "contract_abi.json": "96e34db74888a7e51a90edd49f492b1533e282bb6cf896cd522b54380b9b93c1",
+    "e1_runtime/batches_e1.csv": "2d895c54a1fe911a3ab1d035de11b907f6b09fad732bc765dd918cc664d39ccb",
+    "e1_runtime/hourly_operations_e1.csv": "94fc98ce21d82619b8578a9c7ec7afe45441b20ad05756aba7715f60b3636389"
+  },
+  "blockchain_read_only": {
+    "rpc_provider": "PublicNode",
+    "rpc_configured": true,
+    "contract_address": "0x507e68ad745B6780875Ad73A3328df23ea0679fB",
+    "account_address": "0x7623884bE7F1677b57C0441b74842c819E1bA623",
+    "signing_key_present": true,
+    "chain_id": 11155111,
+    "latest_block": 12168985,
+    "latest_block_timestamp_utc": "2026-11-19T14:27:48+00:00",
+    "contract_code_present": true,
+    "runtime_code_keccak256": "fdc8e3c437d6bc080e386aeaf39a1efeb23996b519455c95c0dda407230a0ce6",
+    "account_has_certifier_role": true,
+    "contract_owner": "0x7623884bE7F1677b57C0441b74842c819E1bA623",
+    "rpc_check_status": "ok"
+  },
+  "read_only_http_smoke": {
+    "status": "completed",
+    "total_calls": 6,
+    "operation_summary": {
+      "e1_rule_evaluation_read": {
+        "calls": 3,
+        "http_200": 3,
+        "pilot_median_ms": 11.06
+      },
+      "batch_retrieval_read": {
+        "calls": 3,
+        "http_200": 3,
+        "pilot_median_ms": 3.732
+      }
+    },
+    "interpretation": "Preliminary API client round-trip times only. Not E2 production metrics.",
+    "csv_filename": "e2_get_pilot_20261119T142749Z.csv"
+  }
+}

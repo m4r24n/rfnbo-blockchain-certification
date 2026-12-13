@@ -1,0 +1,10 @@
+endpoint,method,number_of_runs,successful_runs,average_response_time_ms,minimum_time_ms,maximum_time_ms,standard_deviation_ms,success_rate_percent
+/,GET,1,1,15.64,15.64,15.64,,100.0
+/audit_events/,GET,10,10,2377.19,1123.82,4645.91,1127.8,100.0
+/certificates,GET,10,10,4.91,2.48,15.3,3.74,100.0
+/get_certificate_pretty/,GET,10,10,380.67,356.83,405.14,14.44,100.0
+/issue_certificate/ wait_for_receipt=False,POST,5,1,680.22,527.65,1244.59,315.77,20.0
+/issue_certificate/ wait_for_receipt=True,POST,5,2,5335.43,514.26,13479.67,6616.87,40.0
+/revoke_certificate/ wait_for_receipt=False,POST,3,1,1261.31,7.05,3025.19,1572.28,33.33
+/upload_to_ipfs/,POST,10,10,31.43,18.14,108.56,27.53,100.0
+/verify/{certificateId},GET,10,10,383.92,356.44,531.28,52.4,100.0

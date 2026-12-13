@@ -1,0 +1,88 @@
+{
+  "checked_at_utc": "2026-11-19T17:35:43.626707+00:00",
+  "scope": "local static ABI and backend compatibility; not an end-to-end test",
+  "contract": "V0E7 / CertificateManagerE7.sol",
+  "optimizer_status": "confirm from hardhat.e7.config.cjs and build info prior to freeze",
+  "source_sha256": "9cad74a9db786de18cfa8bbd092b4cb089427c72896eb17d80baaad857d358f3",
+  "compiled_artifact_sha256": "9f3e7072251a26efdb70211cdefac9592c0bfd8dfcaf37c82e9b897cc1784d2a",
+  "backend_abi_sha256": "96e34db74888a7e51a90edd49f492b1533e282bb6cf896cd522b54380b9b93c1",
+  "checks": [
+    {
+      "check": "ABI method issueCertificate(string,address,string,uint256)",
+      "status": "PASS",
+      "detail": "same input and output types"
+    },
+    {
+      "check": "ABI method revokeCertificate(string,string)",
+      "status": "PASS",
+      "detail": "same input and output types"
+    },
+    {
+      "check": "ABI method getCertificate(string)",
+      "status": "PASS",
+      "detail": "same input and output types"
+    },
+    {
+      "check": "ABI method isValid(string)",
+      "status": "PASS",
+      "detail": "same input and output types"
+    },
+    {
+      "check": "ABI method addCertifier(address)",
+      "status": "PASS",
+      "detail": "same input and output types"
+    },
+    {
+      "check": "ABI method CERTIFIER_ROLE()",
+      "status": "PASS",
+      "detail": "same input and output types"
+    },
+    {
+      "check": "ABI method hasRole(bytes32,address)",
+      "status": "PASS",
+      "detail": "same input and output types"
+    },
+    {
+      "check": "Event ABI CertificateIssued(string,address,address,string,uint256,uint256)",
+      "status": "PASS",
+      "detail": "same indexed topics"
+    },
+    {
+      "check": "Event ABI CertificateRevoked(string,address,string,uint256)",
+      "status": "PASS",
+      "detail": "same indexed topics"
+    },
+    {
+      "check": "E1 rule gate present in certify route",
+      "status": "PASS",
+      "detail": "This static check does not prove all bypass routes are closed"
+    },
+    {
+      "check": "Backend uses contract_abi.json",
+      "status": "PASS",
+      "detail": "New E7 ABI should be installed only with planned testnet switch"
+    },
+    {
+      "check": "Legacy expireCertificate use",
+      "status": "PASS",
+      "detail": "No direct use identified in backend main.py"
+    },
+    {
+      "check": "Backend getCertificate producer index",
+      "status": "PASS",
+      "detail": "expected arr[1], found ['1']"
+    },
+    {
+      "check": "Backend getCertificate certifier index",
+      "status": "PASS",
+      "detail": "expected arr[2], found ['2']"
+    },
+    {
+      "check": "E7 off-chain rule trust boundary documented",
+      "status": "PASS",
+      "detail": "Role-holding address can still call contract without FastAPI E1 checks"
+    }
+  ],
+  "review_count": 0,
+  "no_transactions_sent": true
+}

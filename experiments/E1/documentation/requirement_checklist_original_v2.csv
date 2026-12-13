@@ -1,0 +1,23 @@
+requirement_id,supervisor_requirement,implementation_status,artifact_or_test,remaining_publication_task
+E1-01,Single fixed-seed Python generator,Implemented,src/generate_dataset_v2.py; data_demo/dataset_manifest.json,None for synthetic baseline
+E1-02,No AI-dependent row-generation step,Implemented,Python generator and parameters,Disclose AI assistance in manuscript as applicable
+E1-03,Raw bidding zones and commissioning metadata,Implemented,batches_v2.csv,Check final legal scope and asset assumptions
+E1-04,Hourly electrolyser load / contracted supply,Implemented synthetic,hourly_operations_v2.csv,Replace generation profile with real ENTSO-E observed profile shape
+E1-05,Hourly day-ahead prices,Implemented synthetic scenario prices,hourly_operations_v2.csv,Use ENTSO-E documented day-ahead price observations and cite provenance
+E1-06,EU 2023/1184 additionality computed,Selected pathway implemented,src/generate_dataset_v2.py,Review exceptions and regulatory interpretation
+E1-07,Monthly versus hourly matching incl low-price exception,Selected pathway implemented,src/generate_dataset_v2.py,Validate allocation/exemption legal fidelity
+E1-08,Geographic zone/price condition,Selected pathway implemented,src/generate_dataset_v2.py,Verify real topology and historical price period assumptions
+E1-09,GHG intensity and saving computed,Illustrative Annex components implemented,evaluation_results_v2.csv,Source industrial/scientific LCA inputs if claiming complete RFNBO
+E1-10,Independent ground truth via injection,Implemented synthetic scenario labels,evaluation_only/injection_log_ground_truth.csv,Do not describe controlled scenario agreement as independent industrial validation
+E1-11,All 350 batches scored,Implemented,evaluation_results_v2.csv,None
+E1-12,Precision recall F1 overall and per-rule,Implemented controlled synthetic,src/validate_and_report.py; confusion_matrix_per_rule.csv,Explain controlled scenario label design in methods
+E1-13,Boundary tests 70 and 69.99 percent; 22 and 22.01 yield,Implemented,tests/test_e1_v2.py,None
+E1-14,36-month and 2038 boundaries,Implemented,tests/test_e1_v2.py,None
+E1-15,Month and hour boundaries,Implemented,scenario log and unit tests,Add targeted expanded multi-period policy tests at integration stage
+E1-16,UTC and EU DST changeover,Implemented,tests/test_e1_v2.py,Document timezone translation for any local metered data imported
+E1-17,Mutation score each eligible batch,Implemented,763 targeted mutations; mutation_test_results.csv,None for controlled baseline
+E1-18,Source-backed assumptions and generator parameter distributions,Partially implemented,documentation/parameter_sources.csv,Replace or justify all scenario-only ranges with academic/industry evidence
+E1-19,Release code/data with stable DOI,Not done,README.md,Release after freeze and supervisor review
+C3-01,True historical Sepolia issuance count,Not done,Original deployed contract logs,Export and verify CertificateIssued receipt events separately from synthetic batches
+E6-01,Synthetic 1/4/16 KB evidence payloads,Prepared,data_demo/evidence_sample and manifest,Actually measure Solidity on-chain/calldata/event gas later
+E7-01,Reproducible evidence-signature checking,Prototype only,Ed25519 in generator,Do not treat as Solidity audit or real two-organisation key custody
